@@ -39,7 +39,7 @@ Then invoke `$fhir-real-world-examples` in a new chat.
 
 Then invoke `/fhir-real-world-examples:fhir-real-world-examples`.
 
-Both plugin manifests load the same [skill](plugins/fhir-real-world-examples/skills/fhir-real-world-examples/SKILL.md). Installation commands follow the repository-marketplace pattern used by the FHIR Chimney Sweep plugin. See [verification notes](docs/verification.md) for the checks actually performed on this release.
+Both plugin manifests load the same [skill](plugins/fhir-real-world-examples/skills/fhir-real-world-examples/SKILL.md). Installation commands follow the repository-marketplace pattern used by the [FHIR Chimney Sweep plugin](https://github.com/jdlnolen/fhir-chimney-sweep). See [verification notes](docs/verification.md) for the checks actually performed on this release.
 
 ## Example requests
 
