@@ -1,0 +1,17 @@
+{
+  "name": "fhir-real-world-examples",
+  "version": "0.1.0",
+  "description": "Inventory existing FHIR examples, propose coverage gaps, find public sources, and generate traceable examples.",
+  "author": {
+    "name": "JD"
+  },
+  "repository": "https://github.com/jdlnolen/fhir-real-world-examples",
+  "license": "MIT",
+  "keywords": [
+    "fhir",
+    "hl7",
+    "implementation-guide",
+    "examples",
+    "provenance"
+  ]
+}

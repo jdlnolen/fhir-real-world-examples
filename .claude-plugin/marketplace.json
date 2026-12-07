@@ -1,0 +1,17 @@
+{
+  "name": "fhir-real-world-examples",
+  "owner": {
+    "name": "JD"
+  },
+  "metadata": {
+    "description": "Source-grounded FHIR example discovery and generation.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "fhir-real-world-examples",
+      "source": "./plugins/fhir-real-world-examples",
+      "description": "Inventory existing FHIR examples, propose coverage gaps, find public sources, and generate traceable examples."
+    }
+  ]
+}

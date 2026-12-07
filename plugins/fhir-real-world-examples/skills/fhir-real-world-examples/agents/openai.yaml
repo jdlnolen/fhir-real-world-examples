@@ -1,0 +1,4 @@
+interface:
+  display_name: "FHIR Real-World Examples"
+  short_description: "Find public reports and draft traceable FHIR examples"
+  default_prompt: "Use $fhir-real-world-examples to find public source examples for this IG or FHIR resource and create reviewable FHIR examples."

@@ -1,0 +1,34 @@
+{
+  "name": "fhir-real-world-examples",
+  "version": "0.1.0",
+  "description": "Inventory existing FHIR examples, propose coverage gaps, find public sources, and generate traceable examples.",
+  "author": {
+    "name": "JD"
+  },
+  "repository": "https://github.com/jdlnolen/fhir-real-world-examples",
+  "license": "MIT",
+  "keywords": [
+    "fhir",
+    "hl7",
+    "implementation-guide",
+    "examples",
+    "provenance"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "FHIR Real-World Examples",
+    "shortDescription": "Propose missing examples and generate them from cited sources.",
+    "longDescription": "Inspect existing IG or resource examples, identify distinct coverage gaps, find public sample documents, and generate FHIR examples with source mappings and validation evidence.",
+    "developerName": "JD",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Find gaps in this IG\u2019s examples, propose useful additions, and find public sources for them.",
+      "Create source-grounded examples for this FHIR resource and preserve each source reference."
+    ]
+  }
+}
