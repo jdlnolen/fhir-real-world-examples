@@ -15,6 +15,10 @@ It starts by reading what is already there. Each proposal identifies its nearest
 
 A request for proposals stops with proposals and sources. An end-to-end request continues through the authorized generation without adding a selection gate. When no batch size is specified, it generates the smallest coherent example for the best supported high-priority gap and leaves the other proposals in the backlog.
 
+## Worked IG example
+
+The [COW sample workflow](plugins/fhir-real-world-examples/skills/fhir-real-world-examples/references/sample-workflow/workflow.md) includes an existing-example inventory, a proposal list with duplicate/variant decisions, the public source register, field mapping, a generated eight-resource Bundle, and saved validation results. It demonstrates a useful extension of an existing scenario rather than claiming a new clinical scenario.
+
 ## Install
 
 ### Codex

@@ -78,3 +78,7 @@ Use the project's existing format; otherwise create one dedicated output folder 
 - validation evidence and concise review notes.
 
 For search-only requests, omit generation and validator artifacts. Keep source documents out of public commits unless redistribution is permitted. Report which proposal gaps were filled, which remain, source links, and exact validation limits. Generation does not authorize submission, publication, or modification of an IG repository.
+
+## Worked IG example
+
+When a concrete demonstration helps, read the [COW sample workflow](references/sample-workflow/workflow.md). It includes inventory, proposals, an explicit duplicate rejection, source references, mapping, a generated Bundle, and validation evidence. Treat it as an illustration tied to its recorded package hash; do not assume its coverage inventory remains current or copy its clinical assumptions into other cases.

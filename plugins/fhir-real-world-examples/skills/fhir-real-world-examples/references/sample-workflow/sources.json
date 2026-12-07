@@ -1,0 +1,43 @@
+{
+  "target": {
+    "package_id": "hl7.fhir.uv.cow",
+    "version": "1.0.0-ballot",
+    "fhir_version": "4.0.1",
+    "build_date": "2026-11-21",
+    "status": "continuous-build draft, not authorized publication"
+  },
+  "sources": [
+    {
+      "source_id": "SRC-COW",
+      "url": "https://build.fhir.org/ig/HL7/fhir-cow-ig/package.tgz",
+      "title": "Clinical Order Workflows conformance package",
+      "publisher": "HL7 International / Orders and Observations",
+      "accessed_on": "2026-12-07",
+      "sha256": "d6d98aad7eca4bee0b6b5ecc747f101d83940d6bbcc70a1f0b4bddee638ec3c2",
+      "local_copy": "not bundled; fetch and verify hash",
+      "purpose": "Target definitions and example inventory"
+    },
+    {
+      "source_id": "SRC-REPORT",
+      "url": "https://files.labcorp.com/testmenu-d8/sample_reports/001032.pdf",
+      "title": "Glucose sample report, test 001032",
+      "publisher": "Labcorp",
+      "accessed_on": "2026-12-07",
+      "document_type": "public educational/sample report, not actual patient evidence",
+      "location": "PDF page 1, glucose row, specimen dates, final-report footer",
+      "sha256": "f1a75990c075b3bb5d7ebb8ae23f203c4b2ab7f9b392c66026a6580c3a26a23c",
+      "reuse_status": "Copyrighted; redistribution permission not established. PDF not bundled. Only selected factual values are mapped.",
+      "local_copy": "not redistributed",
+      "purpose": "Clinical result facts"
+    },
+    {
+      "source_id": "SRC-CATALOG",
+      "url": "https://www.labcorp.com/tests/001032/glucose",
+      "title": "Glucose test catalog 001032",
+      "publisher": "Labcorp",
+      "accessed_on": "2026-12-06",
+      "document_type": "catalog",
+      "purpose": "Serum/plasma are catalog specimen options; not proof of specimen type in the sample report."
+    }
+  ]
+}

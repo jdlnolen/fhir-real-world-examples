@@ -1,0 +1,42 @@
+{
+  "example_id": "COW-EX-001",
+  "proposal_id": "COW-GAP-001",
+  "artifacts": [
+    "cow-glucose-bundle.json"
+  ],
+  "resource_ids": [
+    "Patient/cow-patient",
+    "Organization/cow-placer",
+    "Organization/cow-filler",
+    "ServiceRequest/cow-glucose-order",
+    "Task/cow-glucose-task",
+    "Specimen/cow-serum",
+    "DiagnosticReport/cow-glucose-report",
+    "Observation/cow-glucose"
+  ],
+  "target": {
+    "package_id": "hl7.fhir.uv.cow",
+    "version": "1.0.0-ballot",
+    "fhir_version": "4.0.1",
+    "build_date": "2026-11-21",
+    "status": "continuous-build draft, not authorized publication"
+  },
+  "sources": [
+    {
+      "source_id": "SRC-REPORT",
+      "url": "https://files.labcorp.com/testmenu-d8/sample_reports/001032.pdf",
+      "location": "PDF page 1, glucose row, specimen dates, final-report footer",
+      "accessed_on": "2026-12-07"
+    },
+    {
+      "source_id": "SRC-COW",
+      "url": "https://build.fhir.org/ig/HL7/fhir-cow-ig/package.tgz",
+      "sha256": "d6d98aad7eca4bee0b6b5ecc747f101d83940d6bbcc70a1f0b4bddee638ec3c2"
+    }
+  ],
+  "source_register": "sources.json",
+  "field_mapping": "mapping.md",
+  "workflow_and_inventory": "workflow.md",
+  "review_status": "draft",
+  "transformation": "AI-assisted source-to-FHIR adaptation with synthetic identities, actors, and order/Task events; does not describe Labcorp operational history."
+}
